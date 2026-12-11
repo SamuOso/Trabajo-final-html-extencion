@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biblioteca Liber | Inicio</title>
+    <meta name="description" content="Descubre libros, autores y experiencias de lectura en Biblioteca Liber.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white sticky-top" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3" href="index.html">L<span class="text-danger">I</span>BER</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+                    </ul>
+                    <a class="btn btn-outline-dark me-2" href="registro.html">Registrarse</a>
+                    <button class="btn btn-outline-dark" type="button" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">Iniciar sesión</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-biblioteca d-flex align-items-end text-white">
+            <video class="hero-video" autoplay muted loop playsinline
+                poster="img/photos/hero-poster.jpg" aria-label="Video de presentación de la biblioteca">
+                <source src="img/video/hero-libros.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video.
+            </video>
+            <div class="container py-5">
+                <p class="text-warning fw-semibold text-uppercase">Lectura para todos</p>
+                <h1 class="display-3 fw-semibold mb-4">El conocimiento comienza al abrir un libro.</h1>
+                <a class="btn btn-biblioteca btn-lg me-2" href="productos.html">Explorar colección</a>
+                <a class="btn btn-outline-light btn-lg" href="nosotros.html">Conocer Liber</a>
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <div class="row align-items-end mb-4">
+                <div class="col-lg-8">
+                    <p class="text-danger fw-bold text-uppercase mb-2">Nuestra selección</p>
+                    <h2 class="section-title display-5">Libros que despiertan preguntas</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="productos.html" class="text-danger fw-semibold">Ver todo el catálogo →</a>
+                </div>
+            </div>
+            <div class="row g-4">
+                <article class="col-md-4">
+                    <div class="card card-libro">
+                        <img src="img/photos/photo-1544947950-fa07a98d237f.avif" class="card-img-top"
+                            alt="Libros abiertos sobre una mesa">
+                        <div class="card-body">
+                            <h3 class="h5">Novela y narrativa</h3>
+                            <p class="card-text">Historias que amplían nuestra forma de mirar el mundo.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-md-4">
+                    <div class="card card-libro">
+                        <img src="img/photos/photo-1512820790803-83ca734da794.avif" class="card-img-top"
+                            alt="Colección de libros clásicos">
+                        <div class="card-body">
+                            <h3 class="h5">Clásicos</h3>
+                            <p class="card-text">Obras esenciales para construir conversaciones duraderas.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-md-4">
+                    <div class="card card-libro">
+                        <img src="img/photos/photo-1519682337058-a94d519337bc.avif" class="card-img-top"
+                            alt="Persona leyendo en un espacio tranquilo">
+                        <div class="card-body">
+                            <h3 class="h5">Filosofía e ideas</h3>
+                            <p class="card-text">Lecturas para comprender nuevas perspectivas y pensadores.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="bg-dorado-suave py-5" aria-labelledby="serviciosTitulo">
+            <div class="container">
+                <h2 id="serviciosTitulo" class="section-title display-6 mb-4">Un espacio para lectores</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white h-100">
+                            <h3 class="h4">Búsquedas personalizadas</h3>
+                            <p>Te ayudamos a encontrar la lectura ideal según tus intereses.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white h-100">
+                            <h3 class="h4">Clubes de lectura</h3>
+                            <p>Conecta con otros lectores mediante encuentros y recomendaciones.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white h-100">
+                            <h3 class="h4">Reserva en línea</h3>
+                            <p>Consulta disponibilidad y reserva títulos desde cualquier lugar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-biblioteca py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <h2 class="h3">LIBER</h2>
+                    <p>Un lugar para descubrir, aprender y compartir historias.</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="h6 text-uppercase">Explorar</h3><a class="d-block" href="nosotros.html">Sobre
+                        nosotros</a><a class="d-block" href="productos.html">Catálogo</a>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h6 text-uppercase">Sitios de interés</h3><a class="d-block"
+                        href="https://www.bibliotecadigitaldebogota.gov.co/" target="_blank" rel="noopener">Biblioteca
+                        Digital de Bogotá</a><a class="d-block" href="https://www.cervantes.es/" target="_blank"
+                        rel="noopener">Instituto Cervantes</a>
+                </div>
+            </div>
+            <hr>
+            <p class="small mb-0">© 2026 Biblioteca Liber. Samuel Osorio Franco.</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="loginModalLabel">Inicio de sesión</h2><button type="button"
+                        class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3"><label for="usuario" class="form-label">Usuario</label><input id="usuario"
+                                class="form-control"></div>
+                        <div class="mb-3"><label for="clave" class="form-label">Contraseña</label><input id="clave"
+                                type="password" class="form-control"></div>
+                        <button type="button" class="btn btn-biblioteca w-100" data-bs-dismiss="modal">Acceder</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

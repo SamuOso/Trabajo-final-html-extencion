@@ -1,0 +1,96 @@
+:root {
+    --biblioteca-rojo: #a52834;
+    --biblioteca-dorado: #c6a15b;
+    --biblioteca-crema: #f7f3ea;
+    --biblioteca-tinta: #24211d;
+}
+
+body {
+    background: var(--biblioteca-crema);
+    color: var(--biblioteca-tinta);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar-brand,
+.display-serif {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.navbar {
+    border-bottom: 1px solid rgba(36, 33, 29, .12);
+}
+
+.hero-biblioteca {
+    position: relative;
+    overflow: hidden;
+    min-height: 72vh;
+    background: url("../img/photos/hero-poster.jpg") center/cover no-repeat;
+}
+
+.hero-biblioteca::before {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(20, 18, 15, .82), rgba(20, 18, 15, .25));
+    content: "";
+    pointer-events: none;
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-biblioteca > .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-biblioteca h1 {
+    max-width: 760px;
+}
+
+.btn-biblioteca {
+    --bs-btn-bg: var(--biblioteca-rojo);
+    --bs-btn-border-color: var(--biblioteca-rojo);
+    --bs-btn-hover-bg: #7e1d27;
+    --bs-btn-hover-border-color: #7e1d27;
+    --bs-btn-color: #fff;
+}
+
+.section-title {
+    color: var(--biblioteca-rojo);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.card-libro {
+    border: 0;
+    box-shadow: 0 12px 30px rgba(36, 33, 29, .08);
+    height: 100%;
+}
+
+.card-libro img {
+    height: 260px;
+    object-fit: cover;
+}
+
+.bg-dorado-suave {
+    background: #eee5d3;
+}
+
+.footer-biblioteca {
+    background: var(--biblioteca-tinta);
+    color: #fff;
+}
+
+.footer-biblioteca a {
+    color: #ded6c7;
+    text-decoration: none;
+}
+
+.footer-biblioteca a:hover {
+    color: #fff;
+}
